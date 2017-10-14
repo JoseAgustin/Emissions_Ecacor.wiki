@@ -1,6 +1,6 @@
 # Welcome to the Emissions_Ecacor wiki!
 
-An importar part of the air pollution modeling is the emissions inventories, here a set of fortran codes are used to convert the annual emissions inventory for 2014 to a WRF-chem model input.
+An important part of the air pollution modeling is the emissions inventories, here a set of fortran codes are used to convert the annual emissions inventory to a WRF-chem model input.
 
 ## Sistem Description
 
